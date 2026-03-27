@@ -1,3 +1,3 @@
 # Algorand Course Project
 
-This repository is created for Assignment 1. Throughout this course, I will use this repository to build and maintain the smart contracts and frontend code for my Algorand decentralized application.
+This repository will contain the smart contracts and frontend code for a decentralized voting application built on the Algorand blockchain. It will allow users to securely vote on polls.
